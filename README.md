@@ -226,9 +226,9 @@ Explainify/
 
 ---
 
-## 🙌 Built for IncludAI 2026
+## 🙌 Built for ConstractEd 2026
 
-Explainify was created for the [IncludAI – Neurodiversity Hackathon](https://includai-2026.devpost.com) as a tool that makes learning accessible through visual and auditory content.
+Explainify was created for the **ConstractEd 2026** as a tool that makes learning accessible through visual and auditory content.
 
 ---
 
